@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:layout_marginStart="12dp"
+    android:layout_marginEnd="12dp"
+    android:layout_marginBottom="4dp"
+    app:cardElevation="6dp"
+    app:cardCornerRadius="12dp"
+    app:cardBackgroundColor="#FFFFFF" android:foreground="?android:attr/selectableItemBackground">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="140dp"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imgsepatu"
+            android:layout_width="110dp"
+            android:layout_height="140dp"
+            android:scaleType="centerCrop"
+            android:background="#A0A0A0" android:contentDescription="gambar" />
+
+        <LinearLayout
+            android:id="@+id/layout_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/imgsepatu"
+            android:layout_alignTop="@id/imgsepatu"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="40dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtnamasepatu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nama Sepatu Keren Banget"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#000000" /> <TextView
+            android:id="@+id/txtharga"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rp 999.999"
+            android:textSize="16sp"
+            android:textColor="#000000" android:layout_marginTop="4dp"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/txtdeskripsi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ini adalah deskripsi singkat tentang sepatu ini. Sepatu ini sangat nyaman digunakan untuk berbagai aktivitas dan memiliki desain yang modern serta stylish."
+                android:textSize="14sp"
+                android:textColor="#666666" android:layout_marginTop="8dp"
+                android:maxLines="3"
+                android:ellipsize="end" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="0dp"
+            android:layout_marginEnd="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Menu"
+            android:src="@drawable/menu"
+            android:padding="8dp"
+            app:tint="#888888" /> </RelativeLayout>
+</androidx.cardview.widget.CardView>

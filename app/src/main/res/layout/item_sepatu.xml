@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="8dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:clickable="true"
+    app:cardBackgroundColor="?attr/colorSurface"> <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="?attr/colorSurface"> <ImageView
+    android:id="@+id/imgsepatu"
+    android:layout_width="140dp"
+    android:layout_height="140dp"
+    android:scaleType="centerCrop"
+    android:layout_marginBottom="12dp"
+    android:background="@color/color_product_image_placeholder" android:layout_gravity="center_horizontal"
+    android:contentDescription="Gambar Sepatu" />
+
+    <TextView
+        android:id="@+id/txtnamasepatu"  android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nike Dunk High"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="?attr/colorOnSurface" android:gravity="start"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/txtdeskripsi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Desain klasik dengan performa tinggi."
+        android:textSize="13sp"
+        android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginTop="4dp"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:gravity="start" />
+
+    <TextView
+        android:id="@+id/txtharga"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rp 1500000"
+        android:textColor="?attr/colorOnSurface" android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"
+        android:layout_gravity="start" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/btnDetail"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="DETAIL"
+            android:textSize="12sp"
+            android:backgroundTint="?attr/colorSurface" android:textColor="@color/color_button_outline_text" style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            app:cornerRadius="8dp"
+            android:singleLine="true"
+            android:ellipsize="end"
+            android:layout_marginEnd="8dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAddToCart"
+            android:layout_width="52dp"
+            android:layout_height="47dp"
+            app:icon="@drawable/baseline_add_shopping_cart_2"
+            app:iconTint="@color/color_button_fill_icon_tint" android:backgroundTint="@color/color_button_fill_bg" app:cornerRadius="8dp"
+            android:insetLeft="0dp"
+            android:insetTop="0dp"
+            android:insetRight="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            app:iconPadding="0dp"
+            app:iconSize="32dp"
+            android:padding="10dp"
+            android:layout_marginStart="0dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
+</androidx.cardview.widget.CardView>

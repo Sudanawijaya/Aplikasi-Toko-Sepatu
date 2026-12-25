@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:icon="@drawable/rumah" android:title="Home" />
+    <item android:id="@+id/nav_order" android:icon="@drawable/rumah" android:title="Order" />
+    <item android:id="@+id/nav_cart" android:icon="@drawable/rumah" android:title="Keranjang" />
+    <item android:id="@+id/nav_profile" android:icon="@drawable/rumah" android:title="Profil" />
+</menu>

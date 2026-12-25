@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_marginTop="5mm"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- Search bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <SearchView
+            android:layout_width="wrap_content"
+            android:layout_height="25dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginTop="12dp"
+            android:queryHint="Search Nike products...">
+
+        </SearchView>
+
+        <EditText
+            android:id="@+id/editTextText9"
+            android:layout_width="332dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ems="10"
+            android:inputType="text"
+            android:text="Cari" />
+
+    </LinearLayout>
+
+    <!-- Nike Logo -->
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="wrap_content"
+        android:layout_height="197dp"
+        android:contentDescription="Nike Logo"
+        android:scaleType="fitCenter"
+        android:src="@drawable/nike_logo_decal_sticker___nike_logo___thriftysigns_removebg_preview" />
+
+    <LinearLayout
+        android:layout_width="411dp"
+        android:layout_height="114dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/imageView9"
+            android:layout_width="344dp"
+            android:layout_height="192dp"
+            android:layout_weight="1"
+            android:src="@drawable/kid_s_air_jordan_1_low_iron_grey_grade_school___white_black_iron_grey___6" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center|end"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView18"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Air Jordan 1 Low Iron"
+                android:textColor="#1D0202"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView8"
+                android:layout_width="239dp"
+                android:layout_height="41dp"
+                android:layout_weight="1"
+                android:text="Klasik, nyaman, dan stylish dengan sentuhan warna abu-abu modern."
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/textView9"
+                android:layout_width="match_parent"
+                android:layout_height="31dp"
+                android:layout_weight="1"
+                android:text="Rp 2.300.000"
+                android:textColor="#3F51B5"
+                android:textSize="12sp" />
+
+            <CheckBox
+                android:id="@+id/checkBox"
+                android:layout_width="137dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Pilih" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="142dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="269dp"
+            android:layout_height="192dp"
+            android:layout_weight="1"
+            android:src="@drawable/aniversario_netshoes____at__80_off___pague_com_visa_use_o_cupom_visa10_e_ganhe___10__off___compre_j____netshoes_removebg_preview" />
+
+        <LinearLayout
+            android:layout_width="310dp"
+            android:layout_height="189dp"
+            android:layout_weight="1"
+            android:gravity="center|end"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Revolution 5"
+                android:textColor="#050000"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textView11"
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:text="Ringan, nyaman, dan cocok untuk aktivitas harian."
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/textView12"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rp 2.500.000"
+                android:textColor="#3F51B5"
+                android:textSize="12sp" />
+
+            <CheckBox
+                android:id="@+id/checkBox5"
+                android:layout_width="109dp"
+                android:layout_height="wrap_content"
+                android:text="Pilih" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_marginTop="14mm"
+        android:layout_height="match_parent"
+        android:gravity="center|center_vertical"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/editTextText10"
+            android:layout_width="308dp"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="text"
+            android:text="Total: Rp 4.700.000"
+            android:textColor="#3F51B5"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/button4"
+            android:layout_width="296dp"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#1A0707"
+            android:text="Masukan keranjang"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+</LinearLayout>

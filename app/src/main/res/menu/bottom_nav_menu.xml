@@ -1,0 +1,26 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/home"
+        android:icon="@drawable/rumah"
+        android:title="" />
+
+    <item
+        android:id="@+id/nav_edu"
+        android:icon="@drawable/rumah"
+        android:title="hhhh" />
+
+    <item
+        android:id="@+id/nav_scan"
+        android:icon="@drawable/rumah"
+        android:title="" />
+
+    <item
+        android:id="@+id/nav_cart"
+        android:icon="@drawable/rumah"
+        android:title="" />
+
+    <item
+        android:id="@+id/nav_search"
+        android:icon="@drawable/rumah"
+        android:title="" />
+</menu>
